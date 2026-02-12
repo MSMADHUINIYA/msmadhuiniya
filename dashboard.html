@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LMS Dashboard</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f6fb;
+      display: flex;
+      min-height: 100vh;
+    }
+
+    .sidebar {
+      width: 250px;
+      background: #1f2d3d;
+      color: white;
+      padding: 20px;
+      position: fixed;
+      height: 100vh;
+    }
+
+    .logo {
+      font-size: 22px;
+      margin-bottom: 30px;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    .menu a {
+      display: block;
+      text-decoration: none;
+      color: white;
+      padding: 12px;
+      margin: 8px 0;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    .menu a:hover {
+      background: #34495e;
+    }
+
+    .menu .active {
+      background: #007bff;
+    }
+
+    .main-content {
+      margin-left: 270px;
+      padding: 25px;
+      width: 100%;
+    }
+
+    .top-header {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 25px;
+      box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .top-header h1 {
+      font-size: 28px;
+      margin-bottom: 8px;
+      color: #222;
+    }
+
+    .top-header p {
+      color: gray;
+    }
+
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 18px;
+      margin-bottom: 30px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      font-size: 16px;
+      margin-bottom: 10px;
+      color: #555;
+    }
+
+    .card-number {
+      font-size: 30px;
+      font-weight: bold;
+      color: #007bff;
+    }
+
+    .recent-section {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .recent-section h2 {
+      margin-bottom: 15px;
+      color: #222;
+    }
+
+    .recent-item {
+      background: #f9fafc;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+      border-left: 5px solid #007bff;
+    }
+
+    .recent-item h3 {
+      margin-bottom: 5px;
+      color: #222;
+    }
+
+    .recent-item p {
+      color: gray;
+      margin-bottom: 10px;
+    }
+
+    .btn-secondary {
+      display: inline-block;
+      text-decoration: none;
+      background: #007bff;
+      color: white;
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .btn-secondary:hover {
+      background: #0056b3;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        flex-direction: column;
+      }
+
+      .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+      }
+
+      .main-content {
+        margin-left: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <aside class="sidebar">
+    <h2 class="logo">University LMS</h2>
+
+    <nav class="menu">
+      <a href="dashboard.html" class="active">Dashboard</a>
+      <a href="courses.html">Courses</a>
+      <a href="assignments.html">Assignments</a>
+      <a href="profile.html">Profile</a>
+      <a href="index.html">Logout</a>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+
+    <header class="top-header">
+      <h1>Dashboard</h1>
+      <p>Welcome back, Student!</p>
+    </header>
+
+    <section class="card-container">
+      <div class="card">
+        <h3>Total Courses</h3>
+        <p class="card-number">5</p>
+      </div>
+
+      <div class="card">
+        <h3>Assignments Due</h3>
+        <p class="card-number">2</p>
+      </div>
+
+      <div class="card">
+        <h3>Completed Tasks</h3>
+        <p class="card-number">12</p>
+      </div>
+
+      <div class="card">
+        <h3>Attendance</h3>
+        <p class="card-number">90%</p>
+      </div>
+    </section>
+
+    <section class="recent-section">
+      <h2>Recent Courses</h2>
+
+      <div class="recent-item">
+        <h3>Web Development</h3>
+        <p>HTML, CSS, JavaScript Basics</p>
+        <a href="course-detail.html" class="btn-secondary">View</a>
+      </div>
+
+      <div class="recent-item">
+        <h3>Database Management</h3>
+        <p>SQL Queries & Normalization</p>
+        <a href="course-detail.html" class="btn-secondary">View</a>
+      </div>
+
+      <div class="recent-item">
+        <h3>Computer Networks</h3>
+        <p>Subnetting, Routing Concepts</p>
+        <a href="course-detail.html" class="btn-secondary">View</a>
+      </div>
+
+    </section>
+
+  </main>
+
+</body>
+</html>

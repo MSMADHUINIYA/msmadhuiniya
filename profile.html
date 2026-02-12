@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LMS Profile</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f6fb;
+      display: flex;
+      min-height: 100vh;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 250px;
+      background: #1f2d3d;
+      color: white;
+      padding: 20px;
+      position: fixed;
+      height: 100vh;
+    }
+
+    .logo {
+      font-size: 22px;
+      margin-bottom: 30px;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    .menu a {
+      display: block;
+      text-decoration: none;
+      color: white;
+      padding: 12px;
+      margin: 8px 0;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    .menu a:hover {
+      background: #34495e;
+    }
+
+    .menu .active {
+      background: #007bff;
+    }
+
+    /* Main Content */
+    .main-content {
+      margin-left: 270px;
+      padding: 25px;
+      width: 100%;
+    }
+
+    /* Header */
+    .top-header {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 25px;
+      box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .top-header h1 {
+      font-size: 28px;
+      margin-bottom: 8px;
+      color: #222;
+    }
+
+    .top-header p {
+      color: gray;
+    }
+
+    /* Profile Box */
+    .profile-box {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+      display: flex;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    .profile-left {
+      flex: 1;
+      min-width: 220px;
+      text-align: center;
+    }
+
+    .profile-pic {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      border: 4px solid #007bff;
+      margin-bottom: 12px;
+    }
+
+    .profile-left h2 {
+      color: #222;
+      margin-bottom: 5px;
+    }
+
+    .profile-left p {
+      color: gray;
+      font-size: 14px;
+    }
+
+    .profile-right {
+      flex: 2;
+      min-width: 250px;
+    }
+
+    .profile-right h3 {
+      margin-bottom: 15px;
+      color: #007bff;
+    }
+
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 12px;
+      background: #f9fafc;
+      border-radius: 8px;
+      margin-bottom: 12px;
+      border-left: 5px solid #007bff;
+    }
+
+    .info-row strong {
+      color: #222;
+    }
+
+    .info-row span {
+      color: gray;
+    }
+
+    /* Button */
+    .btn-row {
+      margin-top: 15px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      text-decoration: none;
+      background: #007bff;
+      color: white;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-size: 14px;
+      display: inline-block;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #0056b3;
+    }
+
+    .btn-secondary {
+      background: #6c757d;
+    }
+
+    .btn-secondary:hover {
+      background: #495057;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      body {
+        flex-direction: column;
+      }
+
+      .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+      }
+
+      .main-content {
+        margin-left: 0;
+      }
+
+      .info-row {
+        flex-direction: column;
+        gap: 5px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2 class="logo">University LMS</h2>
+
+    <nav class="menu">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="courses.html">Courses</a>
+      <a href="assignments.html">Assignments</a>
+      <a href="profile.html" class="active">Profile</a>
+      <a href="index.html">Logout</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <header class="top-header">
+      <h1>Profile</h1>
+      <p>View and manage your student information</p>
+    </header>
+
+    <section class="profile-box">
+
+      <div class="profile-left">
+        <img src="https://via.placeholder.com/130" class="profile-pic" alt="Profile Picture" />
+        <h2>Student Name</h2>
+        <p>B.Sc Computer Science</p>
+      </div>
+
+      <div class="profile-right">
+        <h3>Student Details</h3>
+
+        <div class="info-row">
+          <strong>Register Number</strong>
+          <span>CS202601</span>
+        </div>
+
+        <div class="info-row">
+          <strong>Email</strong>
+          <span>student@gmail.com</span>
+        </div>
+
+        <div class="info-row">
+          <strong>Phone</strong>
+          <span>+91 98765 43210</span>
+        </div>
+
+        <div class="info-row">
+          <strong>Department</strong>
+          <span>Computer Science</span>
+        </div>
+
+        <div class="info-row">
+          <strong>Year</strong>
+          <span>2nd Year</span>
+        </div>
+
+        <div class="btn-row">
+          <a href="dashboard.html" class="btn">Go Dashboard</a>
+          <a href="courses.html" class="btn btn-secondary">View Courses</a>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+</body>
+</html>

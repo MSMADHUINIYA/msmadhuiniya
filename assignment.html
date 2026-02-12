@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LMS Assignments</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f6fb;
+      display: flex;
+      min-height: 100vh;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 250px;
+      background: #1f2d3d;
+      color: white;
+      padding: 20px;
+      position: fixed;
+      height: 100vh;
+    }
+
+    .logo {
+      font-size: 22px;
+      margin-bottom: 30px;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    .menu a {
+      display: block;
+      text-decoration: none;
+      color: white;
+      padding: 12px;
+      margin: 8px 0;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    .menu a:hover {
+      background: #34495e;
+    }
+
+    .menu .active {
+      background: #007bff;
+    }
+
+    /* Main Content */
+    .main-content {
+      margin-left: 270px;
+      padding: 25px;
+      width: 100%;
+    }
+
+    /* Header */
+    .top-header {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 25px;
+      box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .top-header h1 {
+      font-size: 28px;
+      margin-bottom: 8px;
+      color: #222;
+    }
+
+    .top-header p {
+      color: gray;
+    }
+
+    /* Assignment Box */
+    .assignment-box {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .assignment-box h2 {
+      margin-bottom: 15px;
+      color: #222;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    th, td {
+      padding: 12px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+      font-size: 14px;
+    }
+
+    th {
+      background: #007bff;
+      color: white;
+    }
+
+    tr:hover {
+      background: #f1f4ff;
+    }
+
+    /* Status Badge */
+    .status {
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: bold;
+      display: inline-block;
+    }
+
+    .pending {
+      background: #fff3cd;
+      color: #856404;
+    }
+
+    .submitted {
+      background: #d4edda;
+      color: #155724;
+    }
+
+    .late {
+      background: #f8d7da;
+      color: #721c24;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      body {
+        flex-direction: column;
+      }
+
+      .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+      }
+
+      .main-content {
+        margin-left: 0;
+      }
+
+      table {
+        font-size: 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2 class="logo">University LMS</h2>
+
+    <nav class="menu">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="courses.html">Courses</a>
+      <a href="assignments.html" class="active">Assignments</a>
+      <a href="profile.html">Profile</a>
+      <a href="index.html">Logout</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <header class="top-header">
+      <h1>Assignments</h1>
+      <p>Track your assignments and submission status</p>
+    </header>
+
+    <section class="assignment-box">
+      <h2>Assignment List</h2>
+
+      <table>
+        <tr>
+          <th>Assignment</th>
+          <th>Course</th>
+          <th>Due Date</th>
+          <th>Status</th>
+        </tr>
+
+        <tr>
+          <td>HTML Form Design</td>
+          <td>Web Development</td>
+          <td>20-Feb-2026</td>
+          <td><span class="status pending">Pending</span></td>
+        </tr>
+
+        <tr>
+          <td>SQL Query Practice</td>
+          <td>Database Management</td>
+          <td>18-Feb-2026</td>
+          <td><span class="status submitted">Submitted</span></td>
+        </tr>
+
+        <tr>
+          <td>Subnetting Worksheet</td>
+          <td>Computer Networks</td>
+          <td>15-Feb-2026</td>
+          <td><span class="status late">Late</span></td>
+        </tr>
+
+        <tr>
+          <td>CSS Grid Layout</td>
+          <td>Web Development</td>
+          <td>25-Feb-2026</td>
+          <td><span class="status pending">Pending</span></td>
+        </tr>
+
+      </table>
+    </section>
+
+  </main>
+
+</body>
+</html>

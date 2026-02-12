@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Course Details</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f6fb;
+      display: flex;
+      min-height: 100vh;
+    }
+
+    .sidebar {
+      width: 250px;
+      background: #1f2d3d;
+      color: white;
+      padding: 20px;
+      position: fixed;
+      height: 100vh;
+    }
+
+    .logo {
+      font-size: 22px;
+      margin-bottom: 30px;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    .menu a {
+      display: block;
+      text-decoration: none;
+      color: white;
+      padding: 12px;
+      margin: 8px 0;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    .menu a:hover {
+      background: #34495e;
+    }
+
+    .menu .active {
+      background: #007bff;
+    }
+
+    .main-content {
+      margin-left: 270px;
+      padding: 25px;
+      width: 100%;
+    }
+
+    .top-header {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .top-header h1 {
+      font-size: 26px;
+      margin-bottom: 8px;
+      color: #222;
+    }
+
+    .top-header p {
+      color: gray;
+      font-size: 14px;
+    }
+
+    .course-detail-card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+      margin-bottom: 25px;
+    }
+
+    .course-detail-card h2 {
+      color: #007bff;
+      margin-bottom: 10px;
+    }
+
+    .course-detail-card p {
+      color: #555;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+
+    .course-meta {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 10px;
+    }
+
+    .meta-box {
+      background: #f9fafc;
+      padding: 12px;
+      border-radius: 8px;
+      flex: 1;
+      min-width: 180px;
+      border-left: 5px solid #007bff;
+    }
+
+    .meta-box h4 {
+      font-size: 14px;
+      color: #222;
+      margin-bottom: 5px;
+    }
+
+    .meta-box span {
+      color: gray;
+      font-size: 13px;
+    }
+
+    .modules {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .modules h2 {
+      margin-bottom: 15px;
+      color: #222;
+    }
+
+    .module-item {
+      background: #f9fafc;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+      border-left: 5px solid #28a745;
+    }
+
+    .module-item h3 {
+      font-size: 16px;
+      margin-bottom: 5px;
+      color: #222;
+    }
+
+    .module-item p {
+      font-size: 13px;
+      color: gray;
+    }
+
+    .btn-row {
+      margin-top: 20px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      text-decoration: none;
+      background: #007bff;
+      color: white;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-size: 14px;
+      display: inline-block;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #0056b3;
+    }
+
+    .btn-secondary {
+      background: #6c757d;
+    }
+
+    .btn-secondary:hover {
+      background: #495057;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        flex-direction: column;
+      }
+
+      .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+      }
+
+      .main-content {
+        margin-left: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <aside class="sidebar">
+    <h2 class="logo">University LMS</h2>
+
+    <nav class="menu">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="courses.html" class="active">Courses</a>
+      <a href="assignments.html">Assignments</a>
+      <a href="profile.html">Profile</a>
+      <a href="index.html">Logout</a>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+
+    <header class="top-header">
+      <h1>Course Details</h1>
+      <p>Detailed overview of the selected course</p>
+    </header>
+
+    <section class="course-detail-card">
+      <h2>Web Development</h2>
+
+      <p>
+        This course provides complete knowledge of HTML5 and CSS3.
+        Students will learn how to design responsive websites and modern layouts.
+        This course is beginner-friendly and includes hands-on practice modules.
+      </p>
+
+      <div class="course-meta">
+        <div class="meta-box">
+          <h4>Instructor</h4>
+          <span>Mr. Gunalan K</span>
+        </div>
+
+        <div class="meta-box">
+          <h4>Duration</h4>
+          <span>3 Months</span>
+        </div>
+
+        <div class="meta-box">
+          <h4>Status</h4>
+          <span>Active</span>
+        </div>
+
+        <div class="meta-box">
+          <h4>Progress</h4>
+          <span>60% Completed</span>
+        </div>
+      </div>
+
+      <div class="btn-row">
+        <a href="courses.html" class="btn btn-secondary">⬅ Back to Courses</a>
+        <a href="assignments.html" class="btn">View Assignments</a>
+      </div>
+    </section>
+
+    <section class="modules">
+      <h2>Course Modules</h2>
+
+      <div class="module-item">
+        <h3>Module 1: Introduction to HTML</h3>
+        <p>Basics of HTML tags, structure, and page formatting.</p>
+      </div>
+
+      <div class="module-item">
+        <h3>Module 2: CSS Fundamentals</h3>
+        <p>Styling pages using CSS selectors, colors, and typography.</p>
+      </div>
+
+      <div class="module-item">
+        <h3>Module 3: Layout Design</h3>
+        <p>Flexbox, CSS Grid, and creating modern responsive layouts.</p>
+      </div>
+
+      <div class="module-item">
+        <h3>Module 4: Responsive Web Design</h3>
+        <p>Media queries and mobile-friendly website development.</p>
+      </div>
+
+    </section>
+
+  </main>
+
+</body>
+</html>
